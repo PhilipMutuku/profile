@@ -2,1002 +2,325 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfolio of Mwale Philip Mutuku, Electronics Engineer focused on solar electronics, manual fabrication, electrical troubleshooting, embedded systems, quality testing, and AI-assisted workflows.">
-<title>Mwale Philip Mutuku | Electronics Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Philip Mutuku Mwale, Electronics Engineer</title>
+<meta name="description" content="Electronics engineer working in solar electronics, inverter repair, PCB repair, quality assurance, embedded systems and IoT.">
 <style>
-:root {
-  --navy: #10263f;
-  --blue: #1976d2;
-  --sky: #eaf4ff;
-  --ink: #172638;
-  --muted: #637487;
-  --line: #dce6ef;
-  --white: #fff;
-  --bg: #f7faff;
-  --green: #16806b;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 86px;
-}
-
-body {
-  margin: 0;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  color: var(--ink);
-  background: var(--bg);
-  line-height: 1.65;
-}
-
-a {
-  color: inherit;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-.container {
-  width: min(1120px, 92%);
-  margin: auto;
-}
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: rgba(255, 255, 255, .94);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
-}
-
-.nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  min-height: 72px;
-}
-
-.brand {
-  font-weight: 850;
-  color: var(--navy);
-  letter-spacing: -.04em;
-  text-decoration: none;
-  font-size: 1.04rem;
-}
-
-.brand span {
-  color: var(--blue);
-}
-
-nav {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-}
-
-nav a {
-  text-decoration: none;
-  font-size: .91rem;
-  font-weight: 650;
-  color: #40536a;
-}
-
-nav a:hover {
-  color: var(--blue);
-}
-
-.menu {
-  display: none;
-  background: none;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 8px 12px;
-  font-size: 1.1rem;
-}
-
-.hero {
-  padding: 76px 0 68px;
-  background: radial-gradient(circle at 85% 18%, #d8eaff 0, transparent 30%), linear-gradient(135deg, #f7fbff, #edf5ff);
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  gap: 55px;
-  align-items: center;
-}
-
-.eyebrow {
-  display: inline-flex;
-  gap: 9px;
-  align-items: center;
-  padding: 7px 12px;
-  border-radius: 99px;
-  background: #e2f2ee;
-  color: #116854;
-  font-size: .82rem;
-  font-weight: 750;
-}
-
-.dot {
-  height: 8px;
-  width: 8px;
-  background: #19a47f;
-  border-radius: 50%;
-}
-
-h1 {
-  font-size: clamp(2.6rem, 5.7vw, 4.7rem);
-  line-height: 1.04;
-  letter-spacing: -.06em;
-  margin: 22px 0 18px;
-  color: var(--navy);
-}
-
-h1 span {
-  color: var(--blue);
-}
-
-.hero p {
-  font-size: 1.12rem;
-  color: #53677d;
-  max-width: 650px;
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
-}
-
-.btn {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  border-radius: 12px;
-  padding: 12px 18px;
-  font-weight: 750;
-  text-decoration: none;
-  border: 1px solid transparent;
-  transition: .2s;
-}
-
-.btn-primary {
-  background: var(--blue);
-  color: white;
-  box-shadow: 0 8px 22px #1976d229;
-}
-
-.btn-primary:hover {
-  background: #105fb1;
-  transform: translateY(-2px);
-}
-
-.btn-secondary {
-  border-color: #c8d7e6;
-  background: white;
-  color: var(--navy);
-}
-
-.btn-secondary:hover {
-  border-color: var(--blue);
-}
-
-.hero-photo {
-  position: relative;
-}
-
-.hero-photo img {
-  height: 480px;
-  width: 100%;
-  object-fit: contain;
-  background: #0f172a;
-  border-radius: 28px;
-  box-shadow: 0 25px 65px #183d6524;
-}
-
-.photo-label {
-  position: absolute;
-  left: -22px;
-  bottom: 24px;
-  background: white;
-  padding: 16px 18px;
-  border-radius: 16px;
-  box-shadow: 0 10px 30px #17345220;
-  max-width: 220px;
-}
-
-.photo-label strong {
-  display: block;
-  color: var(--navy);
-}
-
-.photo-label small {
-  color: var(--muted);
-}
-
-.stats {
-  margin-top: -1px;
-  background: white;
-  border-bottom: 1px solid var(--line);
-}
-
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  padding: 24px 0;
-  gap: 18px;
-}
-
-.stat {
-  padding-left: 18px;
-  border-left: 3px solid #c8e1ff;
-}
-
-.stat strong {
-  display: block;
-  color: var(--navy);
-  font-size: 1.05rem;
-}
-
-.stat span {
-  font-size: .83rem;
-  color: var(--muted);
-}
-
-section {
-  padding: 82px 0;
-}
-
-.section-head {
-  max-width: 700px;
-  margin-bottom: 34px;
-}
-
-.kicker {
-  text-transform: uppercase;
-  letter-spacing: .16em;
-  font-size: .75rem;
-  color: var(--blue);
-  font-weight: 850;
-}
-
-.section-head h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.12;
-  letter-spacing: -.045em;
-  color: var(--navy);
-  margin: 10px 0 12px;
-}
-
-.section-head p {
-  margin: 0;
-  color: var(--muted);
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  gap: 45px;
-  align-items: start;
-}
-
-.about-image img {
-  height: 390px;
-  width: 100%;
-  object-fit: cover;
-  border-radius: 22px;
-}
-
-.about-copy p {
-  color: #53677d;
-}
-
-.check-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.check-list li {
-  background: white;
-  border: 1px solid var(--line);
-  padding: 12px;
-  border-radius: 12px;
-  font-size: .91rem;
-  font-weight: 650;
-}
-
-.check-list li:before {
-  content: "✓";
-  color: var(--green);
-  font-weight: 900;
-  margin-right: 8px;
-}
-
-.skills {
-  background: #f0f6fc;
-}
-
-.skill-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-
-.skill-card {
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 24px;
-}
-
-.skill-icon {
-  width: 45px;
-  height: 45px;
-  display: grid;
-  place-items: center;
-  border-radius: 13px;
-  background: var(--sky);
-  font-size: 1.35rem;
-}
-
-.skill-card h3 {
-  color: var(--navy);
-  margin: 15px 0 7px;
-  font-size: 1.08rem;
-}
-
-.skill-card p {
-  font-size: .92rem;
-  color: var(--muted);
-  margin: 0;
-}
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 14px;
-}
-
-.tag {
-  font-size: .77rem;
-  background: #f1f6fb;
-  border: 1px solid #e0e9f1;
-  padding: 5px 9px;
-  border-radius: 99px;
-  color: #42566c;
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
-}
-
-.project {
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: white;
-  box-shadow: 0 8px 24px #183d6508;
-}
-
-.project img {
-  height: 245px;
-  width: 100%;
-  object-fit: cover;
-}
-
-.project-body {
-  padding: 23px;
-}
-
-.project-type {
-  font-size: .75rem;
-  font-weight: 850;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--blue);
-}
-
-.project h3 {
-  font-size: 1.3rem;
-  line-height: 1.25;
-  color: var(--navy);
-  margin: 8px 0 10px;
-}
-
-.project p {
-  color: var(--muted);
-  font-size: .94rem;
-}
-
-.project h4 {
-  margin: 18px 0 6px;
-  font-size: .88rem;
-  color: var(--navy);
-}
-
-.project ul {
-  margin: 0;
-  padding-left: 20px;
-  color: #53677d;
-  font-size: .9rem;
-}
-
-.timeline {
-  position: relative;
-  margin-left: 8px;
-  padding-left: 28px;
-  border-left: 2px solid #d5e5f5;
-}
-
-.role {
-  position: relative;
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 24px 26px;
-  margin-bottom: 20px;
-}
-
-.role:before {
-  content: "";
-  position: absolute;
-  left: -37px;
-  top: 28px;
-  width: 14px;
-  height: 14px;
-  background: var(--blue);
-  border: 4px solid #d9ebff;
-  border-radius: 50%;
-}
-
-.role-top {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.role h3 {
-  margin: 0;
-  color: var(--navy);
-  font-size: 1.18rem;
-}
-
-.role .org {
-  font-weight: 700;
-  color: var(--blue);
-  margin: 3px 0 10px;
-}
-
-.date {
-  white-space: nowrap;
-  background: #eaf4ff;
-  color: #1c5d9f;
-  border-radius: 99px;
-  padding: 5px 10px;
-  font-size: .8rem;
-  font-weight: 800;
-  height: max-content;
-}
-
-.role ul {
-  margin: 8px 0 0;
-  padding-left: 20px;
-  color: #53677d;
-}
-
-.education-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-}
-
-.education {
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 23px;
-}
-
-.education h3 {
-  margin: 0 0 5px;
-  color: var(--navy);
-}
-
-.education .school {
-  color: var(--blue);
-  font-weight: 750;
-}
-
-.education p {
-  margin: 8px 0 0;
-  color: var(--muted);
-  font-size: .92rem;
-}
-
-.gallery {
-  background: #f0f6fc;
-}
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-
-.gallery-grid img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
-  border-radius: 16px;
-}
-
-.contact {
-  background: var(--navy);
-  color: white;
-}
-
-.contact .section-head h2 {
-  color: white;
-}
-
-.contact .section-head p {
-  color: #c2d2e3;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 30px;
-}
-
-.contact-card {
-  background: #193651;
-  border: 1px solid #2b4b68;
-  border-radius: 18px;
-  padding: 24px;
-}
-
-.contact-card h3 {
-  margin-top: 0;
-}
-
-.contact-line {
-  padding: 13px 0;
-  border-bottom: 1px solid #2b4b68;
-  color: #d4e2f0;
-}
-
-.contact-line:last-child {
-  border-bottom: 0;
-}
-
-.contact-line a {
-  color: white;
-  text-decoration: none;
-}
-
-.contact-line a:hover {
-  text-decoration: underline;
-}
-
-.contact-note {
-  font-size: .87rem;
-  color: #c2d2e3;
-}
-
-.contact .btn-secondary {
-  color: var(--navy);
-}
-
-footer {
-  padding: 22px 0;
-  background: #0a1a2c;
-  color: #9fb2c6;
-  font-size: .82rem;
-}
-
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-@media(max-width: 850px) {
-  .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 30px; }
-  .hero-photo { max-width: 560px; }
-  .hero-photo img { height: 400px; }
-  .photo-label { left: 12px; }
-  .skill-grid { grid-template-columns: 1fr 1fr; }
-  .gallery-grid { grid-template-columns: 1fr 1fr; }
-  .stats-grid { grid-template-columns: 1fr 1fr; }
-  .projects-grid { grid-template-columns: 1fr; }
-}
-
-@media(max-width: 620px) {
-  .nav { min-height: 64px; }
-  nav { display: none; position: absolute; top: 64px; left: 0; right: 0; background: white; border-bottom: 1px solid var(--line); padding: 18px 4%; flex-direction: column; align-items: flex-start; gap: 14px; }
-  nav.open { display: flex; }
-  .menu { display: block; }
-  .hero { padding: 52px 0; }
-  .hero-photo img { height: 360px; }
-  section { padding: 60px 0; }
-  .skill-grid, .education-grid, .contact-grid, .gallery-grid { grid-template-columns: 1fr; }
-  .check-list { grid-template-columns: 1fr; }
-  .role { padding: 20px; }
-  .stats-grid { gap: 15px; }
-  .stat { padding-left: 12px; }
-}
+:root{--ink:#07201a;--pcb:#0c3b2e;--ivory:#f2ede1;--silver:#c9ced3;--copper:#b8733a;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--ink);color:var(--ivory);font:19px/1.6 "Times New Roman",Times,serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:11}
+a{color:var(--ivory);text-decoration:none;border-bottom:1px solid var(--copper)}
+a:hover{color:var(--copper)}
+a:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding:calc(16px + env(safe-area-inset-top,0px)) 5vw 16px;background:rgba(7,32,26,.94);backdrop-filter:blur(6px);font-size:17px}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none}
+nav li{border:0;padding:0}
+nav a{border-bottom-color:transparent}
+nav a:hover,nav a.act{border-bottom-color:var(--copper)}
+.brand{font-size:22px;font-weight:bold;border:0}
+section{display:none;max-width:1180px;margin:0 auto;padding:150px 5vw 110px;min-height:100vh}
+section.on{display:block}
+h1{font-size:clamp(56px,9vw,128px);line-height:.92;font-weight:normal;letter-spacing:-.02em;margin-bottom:28px}
+h2{font-size:clamp(38px,5.5vw,70px);line-height:1;font-weight:normal;letter-spacing:-.01em;margin-bottom:30px}
+h3{font-size:24px;line-height:1.25;font-weight:bold;margin-bottom:10px}
+p{color:var(--silver);max-width:64ch;margin-bottom:16px}
+ul{list-style:none;color:var(--silver)}
+li{padding:7px 0;border-bottom:1px solid rgba(242,237,225,.12)}
+.tag{font-style:italic;color:var(--copper);margin-right:8px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:5vw;align-items:center}
+.btns{display:flex;flex-wrap:wrap;gap:28px;margin-top:20px}
+.pile{position:relative;height:540px}
+.pile figure{position:absolute;width:min(300px,60vw);height:284px;padding:10px 10px 34px;background:var(--pcb);box-shadow:0 30px 60px rgba(0,0,0,.5);transform:translate(var(--x),var(--y)) rotate(var(--r));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pile figure:hover{transform:translate(var(--x),calc(var(--y) - 14px)) rotate(0deg)}
+.pile img{display:block;width:100%;height:230px;object-fit:cover;filter:grayscale(.25) contrast(1.05)}
+.pile figcaption{position:absolute;left:12px;bottom:9px;font-style:italic;font-size:15px;color:var(--silver)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:0 44px}
+.skills article{border-top:1px solid rgba(242,237,225,.2);padding:20px 0 34px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:start}
+dl{display:grid;grid-template-columns:150px 1fr;gap:12px 24px;margin-top:30px}
+dt{font-style:italic;color:var(--copper)}
+dd{color:var(--ivory)}
+.lab figure{margin-bottom:60px}
+.lab svg{width:100%;height:auto;display:block;background:var(--pcb);padding:14px}
+.lab figcaption{color:var(--silver);margin-top:12px;max-width:64ch}
+pre{background:#04150f;border-left:2px solid var(--copper);padding:18px 20px;margin-bottom:16px;overflow-x:auto;font-family:inherit;font-size:18px;color:var(--ivory)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:28px;border-top:1px solid rgba(242,237,225,.2);padding:24px 0}
+.job time{font-style:italic;color:var(--copper)}
+.proj{display:grid;grid-template-columns:1fr 1.1fr;gap:5vw;align-items:center;margin-bottom:84px}
+.pimg{background:var(--pcb);padding:10px 10px 14px}
+.pimg img{display:block;width:100%;height:300px;object-fit:cover}
+.pimg figcaption{color:var(--silver);font-style:italic;font-size:15px;margin-top:8px}
+.big{font-size:clamp(26px,4.6vw,52px);border-bottom-width:2px}
+footer{max-width:1180px;margin:0 auto;padding:0 5vw 50px;color:var(--silver);font-size:16px}
+.curtain{position:fixed;inset:0;background:var(--pcb);transform:scaleY(0);z-index:20;pointer-events:none}
+.curtain::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--copper);transform:scaleX(0)}
+.run{animation:wipe 1s cubic-bezier(.7,0,.2,1) forwards}
+.run::after{animation:trace 1s ease forwards}
+@keyframes wipe{0%{transform:scaleY(0);transform-origin:bottom}50%{transform:scaleY(1);transform-origin:bottom}50.01%{transform-origin:top}100%{transform:scaleY(0);transform-origin:top}}
+@keyframes trace{0%{transform:scaleX(0)}45%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+@keyframes drop{from{opacity:0;transform:translate(calc(var(--x) + 90px),calc(var(--y) + 70px)) rotate(calc(var(--r) + 14deg))}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+section.on .pile figure{animation:drop 1s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--d) * 140ms + 650ms)}
+section.on h1,section.on h2{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:600ms}
+@media(max-width:860px){.hero,.two,.proj{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:6px}.pile{height:500px}.pile figure{width:52vw}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#home">PHILIP <span>MWALE.</span></a>
-    <button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav id="nav">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-<main>
-<section class="hero" id="home">
-  <div class="container hero-grid">
-    <div>
-      <div class="eyebrow"><span class="dot"></span> Electronics Engineer · Kenya</div>
-      <h1>Mwale Philip<br><span>Mutuku</span></h1>
-      <p>Electronics Engineer bridging rigorous technical diagnosis, hands-on manual work, solar energy systems, embedded IoT development, and daily AI tools for workflow automation.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">Explore my projects ↗</a>
-        <a class="btn btn-secondary" href="#contact">Contact me</a>
-      </div>
-      <div class="tags" style="margin-top:22px">
-        <span class="tag">Solar Electronics</span>
-        <span class="tag">Manual Field Operations</span>
-        <span class="tag">Embedded Systems</span>
-        <span class="tag">AI Tools Integration</span>
-        <span class="tag">QC & Quality Control</span>
-      </div>
-    </div>
-    <div class="hero-photo">
-      <img src="435586.jpg" alt="Mwale Philip Mutuku">
-      <div class="photo-label">
-        <strong>Mwale Philip Mutuku</strong>
-        <small>Practical Engineering & Hard Work</small>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="curtain" aria-hidden="true"></div>
 
-<div class="stats">
-  <div class="container stats-grid">
-    <div class="stat"><strong>BSc Electronics</strong><span>SEKU · Second Class Upper</span></div>
-    <div class="stat"><strong>Solar & Power Electronics</strong><span>After-sales, diagnostics & refurbishment</span></div>
-    <div class="stat"><strong>Manual Craftsmanship</strong><span>Field installation & mechanical assembly</span></div>
-    <div class="stat"><strong>AI Knowledge</strong><span>Everyday workflow & code optimization</span></div>
-  </div>
+<nav>
+<a class="brand" href="#home">Philip Mwale</a>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#lab">Lab</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#ai">AI</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="on">
+<div class="hero">
+<div>
+<p>Electronics engineer in Machakos and Nairobi, Kenya.</p>
+<h1>Philip Mutuku Mwale</h1>
+<p>I diagnose and repair solar electronics, inverters and circuit boards, test products to a quality standard, and build embedded and IoT systems.</p>
+<div class="btns"><a href="#projects">See my projects</a><a href="#contact">Get in touch</a></div>
 </div>
+<div class="pile">
+<figure style="--x:40px;--y:0px;--r:-4deg;--d:0"><img src="https://philipmutuku.github.io/profile/435586.jpg" alt="Portrait of Philip Mutuku Mwale" onerror="this.remove()"><figcaption>Philip</figcaption></figure>
+<figure style="--x:190px;--y:170px;--r:5deg;--d:1"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Electronics laboratory bench" onerror="this.remove()"><figcaption>Lab bench</figcaption></figure>
+<figure style="--x:0px;--y:250px;--r:-2deg;--d:2"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Solar panels in the field" onerror="this.remove()"><figcaption>Solar field</figcaption></figure>
+</div>
+</div>
+</section>
 
 <section id="about">
-  <div class="container about-grid">
-    <div class="about-image"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85" alt="Engineering Laboratory Work" loading="lazy"></div>
-    <div class="about-copy">
-      <div class="section-head">
-        <div class="kicker">About me</div>
-        <h2>Practical Engineering, Physical Work & AI Productivity</h2>
-        <p>Building real-world solutions through technical precision and strong effort.</p>
-      </div>
-      <p>I hold a Bachelor of Science in Electronics from South Eastern Kenya University (SEKU). My background spans hands-on technical work, after-sales electronic service, solar refurbishment, technical instruction, and municipal energy installations.</p>
-      <p>I am highly capable when it comes to hard manual work—including equipment handling, tool operation, physical field installations, and mechanical assembly. In tandem with physical craftsmanship, I incorporate AI tools daily into my engineering workflow to write and optimize code, analyze technical data, and draft structured documentation rapidly.</p>
-      <ul class="check-list">
-        <li>Heavy manual & site work</li>
-        <li>Fault isolation & repair</li>
-        <li>Solar PV & energy systems</li>
-        <li>Daily AI tool integration</li>
-        <li>Technical instruction</li>
-        <li>Embedded MCU prototyping</li>
-      </ul>
-    </div>
-  </div>
+<h2>Practical engineering, from the bench to the field</h2>
+<div class="two">
+<div>
+<p>I hold a BSc in Electronics from South Eastern Kenya University. My work covers solar electronics, technical teaching and municipal energy installations, so I can work at the bench and on site.</p>
+<p>I am comfortable with physical work: handling equipment, mounting poles and brackets, jointing cables and assembling hardware. I also use AI tools every day to write and debug code, analyse test data and draft documents. I check every result on real hardware.</p>
+</div>
+<dl>
+<dt>Current role</dt><dd>Technician, after-sales, QC and refurbishment, Sun King</dd>
+<dt>Degree</dt><dd>BSc Electronics, SEKU, Second Class Honours (Upper Division), 2021 to 2025</dd>
+<dt>Previously</dt><dd>Electronics instructor, Mumbuni Technical College</dd>
+<dt>Based</dt><dd>Machakos and Nairobi, Kenya</dd>
+<dt>Licence</dt><dd>Class B driving licence</dd>
+</dl>
+</div>
 </section>
 
-<section class="skills" id="skills">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">Capabilities</div>
-      <h2>Technical & Physical Skillset</h2>
-      <p>A comprehensive overview of field operations, electronics engineering, hardware repair, and modern software capabilities.</p>
-    </div>
-    <div class="skill-grid">
-      <div class="skill-card">
-        <div class="skill-icon">🛠️</div>
-        <h3>Manual & Physical Field Work</h3>
-        <p>Demonstrated capability for strenuous physical tasks, site installation, manual equipment handling, and workshop tools.</p>
-        <div class="tags"><span class="tag">Site Assembly</span><span class="tag">Physical Labor</span><span class="tag">Tool Safety</span><span class="tag">Heavy Handling</span></div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">⚡</div>
-        <h3>Electrical Diagnostics & Testing</h3>
-        <p>Structured electrical and component testing using multimeters, oscilloscopes, and wiring continuity protocols.</p>
-        <div class="tags"><span class="tag">Multimeter</span><span class="tag">Oscilloscope</span><span class="tag">Continuity Checks</span><span class="tag">Harness Diagnostics</span></div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">☀️</div>
-        <h3>Solar & Renewable Power</h3>
-        <p>In-depth understanding of solar-powered appliances, battery management systems, charge controllers, and inverters.</p>
-        <div class="tags"><span class="tag">Solar PV</span><span class="tag">Charge Controllers</span><span class="tag">BMS Concepts</span><span class="tag">Refurbishment</span></div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">🔬</div>
-        <h3>Component Repair & PCB Work</h3>
-        <p>Hands-on fault isolation on circuit boards, fine soldering, desoldering, and post-repair quality assurance.</p>
-        <div class="tags"><span class="tag">Analogue & Digital</span><span class="tag">PCB Repair</span><span class="tag">Soldering</span><span class="tag">Quality Control</span></div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">🤖</div>
-        <h3>Embedded Systems & IoT</h3>
-        <p>Microcontroller programming, sensor integration, and real-time control system development.</p>
-        <div class="tags"><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">C / Embedded C</span><span class="tag">Sensor Interfacing</span></div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">💡</div>
-        <h3>AI & Everyday Tech Tools</h3>
-        <p>Daily use of artificial intelligence models to assist in writing logic, troubleshooting hardware code, and accelerating technical research.</p>
-        <div class="tags"><span class="tag">AI Prompt Engineering</span><span class="tag">VS Code</span><span class="tag">Git / GitHub</span><span class="tag">Technical Writing</span></div>
-      </div>
-    </div>
-  </div>
+<section id="skills">
+<h2>Skills, labelled by how I have used them</h2>
+<p>Hands-on means I have done the work on the job or in a project. Working knowledge means I understand it well but have used it less often. Conceptual means I know how it works but have not operated it myself.</p>
+<div class="skills">
+<article><h3>Solar and power electronics</h3><ul>
+<li><span class="tag">Hands-on</span>Charge controller and battery protection fault isolation, home system assembly</li>
+<li><span class="tag">Working knowledge</span>MPPT and PWM controllers, battery management, sizing a panel to a load</li></ul></article>
+<article><h3>Inverters</h3><ul>
+<li><span class="tag">Hands-on</span>Inverter repair, board-level fault isolation, output testing after repair</li>
+<li><span class="tag">Working knowledge</span>DC to AC conversion, output waveforms, load behaviour</li></ul></article>
+<article><h3>PCB repair and soldering</h3><ul>
+<li><span class="tag">Hands-on</span>Fine soldering, desoldering, component replacement, wire harness repair</li>
+<li><span class="tag">Working knowledge</span>Reading schematics and identifying failed components</li></ul></article>
+<article><h3>Testing and quality assurance</h3><ul>
+<li><span class="tag">Hands-on</span>Multimeter and continuity testing, post-repair QC, recorded results</li>
+<li><span class="tag">Working knowledge</span>Oscilloscope measurements, structured test procedures</li></ul></article>
+<article><h3>Inventory and traceability</h3><ul>
+<li><span class="tag">Hands-on</span>Scanning incoming stock and devices for repair, tagging each unit</li>
+<li><span class="tag">Hands-on</span>Tracking parts and stock, analysing repair records for recurring faults</li></ul></article>
+<article><h3>Field installation and cabling</h3><ul>
+<li><span class="tag">Hands-on</span>Cable jointing, trenching, junction box terminations, pole and bracket mounting</li>
+<li><span class="tag">Working knowledge</span>Cable screening and shielding, aerial cable safety procedures</li></ul></article>
+<article><h3>Embedded systems and IoT</h3><ul>
+<li><span class="tag">Hands-on</span>Microcontroller programming in C and Arduino, ESP32 prototypes, sensor integration</li>
+<li><span class="tag">Working knowledge</span>Real-time control logic and sensor data handling for IoT devices</li></ul></article>
+<article><h3>PLCs and automation</h3><ul>
+<li><span class="tag">Conceptual</span>Ladder logic and structured text, input and output mapping</li>
+<li><span class="tag">Conceptual</span>SCADA screens and how a PLC links sensors to drives</li></ul></article>
+</div>
+</section>
+
+<section id="lab" class="lab">
+<h2>Lab notes: power, logic and layout</h2>
+<figure>
+<svg viewBox="0 0 600 140" role="img" aria-label="Solar power chain block diagram">
+<g fill="none" stroke="#f2ede1" stroke-width="2"><rect x="0" y="40" width="120" height="60"/><rect x="160" y="40" width="120" height="60"/><rect x="320" y="40" width="120" height="60"/><rect x="480" y="40" width="120" height="60"/><path d="M120 70H160M280 70H320M440 70H480"/></g>
+<g fill="#f2ede1" font-size="17" text-anchor="middle"><text x="60" y="66">Solar</text><text x="60" y="88">panel</text><text x="220" y="66">Charge</text><text x="220" y="88">controller</text><text x="380" y="66">Battery</text><text x="380" y="88">and BMS</text><text x="540" y="66">Inverter</text><text x="540" y="88">and load</text></g>
+</svg>
+<figcaption>Solar power chain. Energy flows from the panel through the charge controller and battery to the inverter, which feeds the load.</figcaption>
+</figure>
+<figure>
+<svg viewBox="0 0 400 130" role="img" aria-label="Ladder logic start stop rung">
+<g fill="none" stroke="#f2ede1" stroke-width="2"><path d="M30 14V110M370 14V110M30 45H122M138 45H200M216 45H270M286 45H370M122 33V57M138 33V57M122 45V85M138 85V45M122 85H126M134 85H138M126 73V97M134 73V97M200 33V57M216 33V57M200 57L216 33M270 33Q260 45 270 57M286 33Q296 45 286 57"/></g>
+<g fill="#f2ede1" font-size="14" text-anchor="middle"><text x="130" y="24">Start I0.0</text><text x="208" y="24">Stop I0.1</text><text x="300" y="24">Motor Q0.0</text><text x="130" y="116">Q0.0 hold</text></g>
+</svg>
+<figcaption>Start and stop in ladder logic. Start energises the motor, the Q0.0 contact holds it on, and Stop, a normally closed contact, breaks the circuit.</figcaption>
+</figure>
+<pre>Motor := (Start OR Motor) AND NOT Stop;</pre>
+<p>The same rung written in Structured Text.</p>
+<figure>
+<svg viewBox="0 0 400 220" role="img" aria-label="Simplified PCB layout">
+<rect x="10" y="10" width="380" height="200" rx="6" fill="#0a3328" stroke="#c9ced3"/>
+<g fill="none" stroke="#b8733a" stroke-width="4" stroke-linecap="round"><path d="M60 60H170V100M240 100V60H340M60 150H130V180H300V150H340"/></g>
+<rect x="170" y="100" width="70" height="50" fill="#0c3b2e" stroke="#c9ced3" stroke-width="1.5"/>
+<g fill="#c9ced3"><circle cx="60" cy="60" r="6"/><circle cx="340" cy="60" r="6"/><circle cx="60" cy="150" r="6"/><circle cx="340" cy="150" r="6"/><circle cx="300" cy="180" r="6"/><circle cx="130" cy="180" r="6"/></g>
+<text x="205" y="130" fill="#f2ede1" font-size="16" text-anchor="middle">MCU</text>
+</svg>
+<figcaption>Simplified board layout: a microcontroller, copper traces and solder pads. Not to scale.</figcaption>
+</figure>
 </section>
 
 <section id="projects">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">Selected work</div>
-      <h2>Projects & Engineering Demonstrations</h2>
-      <p>Detailed insight into practical engineering solutions, field operations, and technical instruction.</p>
-    </div>
-    <div class="projects-grid">
-      <article class="project">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85" alt="Circuit prototyping" loading="lazy">
-        <div class="project-body">
-          <div class="project-type">Final Year Project · Embedded Systems</div>
-          <h3>Adaptive IoT Traffic Control System with Acoustic Emergency Response</h3>
-          <p>An embedded system designed to automate traffic control dynamically and clear routes for emergency vehicles using acoustic recognition.</p>
-          <h4>Key Contributions</h4>
-          <ul>
-            <li>Programmed control logic on microcontrollers to manage signal cycles dynamically.</li>
-            <li>Integrated acoustic sound-level sensors to recognize emergency frequencies.</li>
-            <li>Leveraged AI code assistants during debugging to resolve timing constraints.</li>
-          </ul>
-          <h4>Skills Demonstrated</h4>
-          <div class="tags"><span class="tag">Embedded C</span><span class="tag">Acoustic Processing</span><span class="tag">AI Code Support</span><span class="tag">Prototyping</span></div>
-        </div>
-      </article>
-      <article class="project">
-        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=85" alt="Solar panels" loading="lazy">
-        <div class="project-body">
-          <div class="project-type">After-Sales Technical Experience</div>
-          <h3>Solar Product Diagnostics & Quality Assurance</h3>
-          <p>Diagnosing and restoring solar-powered home systems, power units, and appliances back to operational standards.</p>
-          <h4>Key Contributions</h4>
-          <ul>
-            <li>Inspected physical casings and performed manual structural repairs.</li>
-            <li>Isolated fault locations in charge control boards and battery protection circuits.</li>
-            <li>Executed continuity checks on cables, solar panel leads, and wire harnesses.</li>
-          </ul>
-          <h4>Skills Demonstrated</h4>
-          <div class="tags"><span class="tag">Fault Isolation</span><span class="tag">Manual Repair</span><span class="tag">Solar PV</span><span class="tag">Quality Assurance</span></div>
-        </div>
-      </article>
-      <article class="project">
-        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=85" alt="Heavy technical work" loading="lazy">
-        <div class="project-body">
-          <div class="project-type">Industrial Attachment · Field Operations</div>
-          <h3>Municipal Solar Lighting Infrastructure & Field Support</h3>
-          <p>Participated in hands-on installation and maintenance of municipal energy systems under the Machakos County Energy Department.</p>
-          <h4>Key Contributions</h4>
-          <ul>
-            <li>Performed manual heavy work, including positioning and securing solar light poles and brackets.</li>
-            <li>Supported cable jointing, trenching, and junction box terminal wiring.</li>
-            <li>Maintained field service logs and reported on operational safety.</li>
-          </ul>
-          <h4>Skills Demonstrated</h4>
-          <div class="tags"><span class="tag">Field Installation</span><span class="tag">Physical Labor</span><span class="tag">Electrical Safety</span><span class="tag">Cable Jointing</span></div>
-        </div>
-      </article>
-      <article class="project">
-        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85" alt="Lab instruction" loading="lazy">
-        <div class="project-body">
-          <div class="project-type">Technical Instruction</div>
-          <h3>Practical Electronics Laboratory Guidance</h3>
-          <p>Instructed college students on component behavior, breadboard construction, and diagnostic measurements.</p>
-          <h4>Key Contributions</h4>
-          <ul>
-            <li>Taught safe handling of workbench hand tools, soldering irons, and measurement instruments.</li>
-            <li>Supervised hands-on circuit assembly, microcontroller setup, and sensor integration.</li>
-          </ul>
-          <h4>Skills Demonstrated</h4>
-          <div class="tags"><span class="tag">Technical Training</span><span class="tag">Workshop Safety</span><span class="tag">Circuit Analysis</span><span class="tag">Mentorship</span></div>
-        </div>
-      </article>
-    </div>
-  </div>
+<h2>Projects and field work</h2>
+<div class="proj">
+<figure class="pimg"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Circuit prototype" onerror="this.remove()"><figcaption>Circuit prototyping, illustrative</figcaption></figure>
+<div>
+<p>Final year project, South Eastern Kenya University</p>
+<h3>Adaptive IoT traffic control with acoustic emergency response</h3>
+<p>An embedded system that changes traffic signal cycles to clear a route for emergency vehicles. Sound-level sensors listen for emergency-vehicle frequencies, and the microcontroller adjusts the signal timing.</p>
+<ul>
+<li>Programmed the control logic to manage signal cycles dynamically</li>
+<li>Integrated sound-level sensors to recognise emergency frequencies</li>
+<li>Used AI code assistants to resolve timing problems during debugging</li>
+</ul>
+</div>
+</div>
+<div class="proj">
+<figure class="pimg"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Solar panels" onerror="this.remove()"><figcaption>Solar systems, illustrative</figcaption></figure>
+<div>
+<p>Sun King, January 2026 to present</p>
+<h3>Solar product diagnostics and quality assurance</h3>
+<p>Diagnosing and restoring solar home systems, power units and appliances to working standard, with quality checks on every repaired unit.</p>
+<ul>
+<li>Isolated faults on charge control boards and battery protection circuits</li>
+<li>Ran continuity checks on cables, panel leads and wire harnesses</li>
+<li>Traced a recurring March fault across repaired units and checked whether particular PCBs were involved</li>
+</ul>
+</div>
+</div>
+<div class="proj">
+<figure class="pimg"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Field tools" onerror="this.remove()"><figcaption>Field installation, illustrative</figcaption></figure>
+<div>
+<p>Machakos County Government, Energy Department, May to August 2024</p>
+<h3>Municipal solar lighting and field support</h3>
+<p>Hands-on installation and maintenance of solar streetlights and their supporting infrastructure.</p>
+<ul>
+<li>Positioned and secured solar light poles and brackets</li>
+<li>Supported cable jointing, trenching and junction box wiring</li>
+<li>Kept field service logs and reported on operational safety</li>
+</ul>
+</div>
+</div>
+<div class="proj">
+<figure class="pimg"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Laboratory bench" onerror="this.remove()"><figcaption>Teaching laboratory, illustrative</figcaption></figure>
+<div>
+<p>Mumbuni Technical College, August 2025 to January 2026</p>
+<h3>Practical electronics teaching</h3>
+<p>Lab-based teaching of circuit behaviour, measurement and embedded systems.</p>
+<ul>
+<li>Taught analogue electronics, digital logic and embedded systems</li>
+<li>Supervised circuit assembly, microcontroller setup and sensor integration</li>
+<li>Taught safe use of hand tools, soldering irons and measuring instruments</li>
+</ul>
+</div>
+</div>
 </section>
 
 <section id="experience">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">Career journey</div>
-      <h2>Professional Work History</h2>
-      <p>Demonstrated history in technical service, manual field execution, and engineering instruction.</p>
-    </div>
-    <div class="timeline">
-      <article class="role">
-        <div class="role-top">
-          <div>
-            <h3>Technician — After-Sales, QC/QA & Refurbishment</h3>
-            <div class="org">Sun King · Kenya</div>
-          </div>
-          <span class="date">Jan 2026 – Present</span>
-        </div>
-        <ul>
-          <li>Conduct comprehensive diagnostic procedures on solar electronics and battery assemblies.</li>
-          <li>Perform manual component replacement, soldering, wire harness repairs, and physical assembly.</li>
-          <li>Verify functionality through stringent post-repair Quality Control (QC) testing.</li>
-        </ul>
-      </article>
-      <article class="role">
-        <div class="role-top">
-          <div>
-            <h3>Electronics Instructor</h3>
-            <div class="org">Mumbuni Technical College · Machakos, Kenya</div>
-          </div>
-          <span class="date">Aug 2025 – Jan 2026</span>
-        </div>
-        <ul>
-          <li>Delivered practical and theoretical lessons on analogue electronics, digital logic, and embedded systems.</li>
-          <li>Guided students through hands-on laboratory exercises, tool usage, and physical circuit assembly.</li>
-        </ul>
-      </article>
-      <article class="role">
-        <div class="role-top">
-          <div>
-            <h3>Industrial Attachment Intern — Energy Department</h3>
-            <div class="org">Machakos County Government · Machakos, Kenya</div>
-          </div>
-          <span class="date">May – Aug 2024</span>
-        </div>
-        <ul>
-          <li>Assisted with physical installation, pole alignment, and maintenance of solar streetlights.</li>
-          <li>Participated in cable jointing, box terminations, and routine field audits.</li>
-        </ul>
-      </article>
-    </div>
-  </div>
+<h2>Experience</h2>
+<div class="job">
+<time>January 2026 to present</time>
+<div>
+<h3>Technician, after-sales, QC and refurbishment</h3>
+<p>Sun King, Kenya. Receives and logs devices for repair, diagnoses and repairs solar electronics, runs quality tests on repaired units, and tracks parts and stock.</p>
+</div>
+</div>
+<div class="job">
+<time>August 2025 to January 2026</time>
+<div>
+<h3>Electronics instructor</h3>
+<p>Mumbuni Technical College, Machakos. Taught practical and theoretical lessons, kept learner marks and equipment logs, and handled parents' questions.</p>
+</div>
+</div>
+<div class="job">
+<time>May to August 2024</time>
+<div>
+<h3>Industrial attachment, Energy Department</h3>
+<p>Machakos County Government. Assisted with installing and maintaining solar streetlights, cable jointing and routine field audits.</p>
+</div>
+</div>
+<div class="job">
+<time>Education</time>
+<div>
+<ul>
+<li>BSc Electronics, South Eastern Kenya University, 2021 to 2025, Second Class Honours (Upper Division)</li>
+<li>Certificate in Computer Applications, Machakos Institute of Technology</li>
+<li>Class B driving licence</li>
+</ul>
+</div>
+</div>
 </section>
 
-<section id="education" class="skills">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">Education & credentials</div>
-      <h2>Academic Background</h2>
-      <p>Higher education in electronics engineering supported by technical certifications.</p>
-    </div>
-    <div class="education-grid">
-      <div class="education">
-        <h3>Bachelor of Science in Electronics</h3>
-        <div class="school">South Eastern Kenya University (SEKU)</div>
-        <p>2021–2025 · Second Class Honours, Upper Division</p>
-        <p>Studied analogue and digital electronics, embedded systems, power electronics, and control theory.</p>
-      </div>
-      <div class="education">
-        <h3>Kenya Certificate of Secondary Education</h3>
-        <div class="school">Kathiani Boys High School</div>
-        <p>2017–2020 · Mean Grade B− (59 points)</p>
-        <p>Solid grounding in mathematics, physics, and chemistry.</p>
-      </div>
-      <div class="education">
-        <h3>Computer Packages Certificate</h3>
-        <div class="school">Machakos Institute of Technology</div>
-        <p>Distinction · 73%</p>
-        <p>Digital application competence and office software mastery.</p>
-      </div>
-      <div class="education">
-        <h3>Driving Qualification</h3>
-        <div class="school">Class B Driving Licence</div>
-        <p>Valid driving licence for field support, site travel, and logistical movement.</p>
-      </div>
-    </div>
-  </div>
+<section id="ai">
+<h2>AI as a working tool</h2>
+<div class="two">
+<div>
+<p>I use AI assistants at work and at home. They speed up writing, debugging and analysis, but I trust a result only after checking it on real hardware.</p>
+<p>If I join your team, I would use AI the same way: to save time on drafting, code and analysis, while the engineering decisions stay with me.</p>
+</div>
+<ul>
+<li>Writing and debugging microcontroller code</li>
+<li>Turning repair records into clear summaries</li>
+<li>Drafting test procedures, reports and documentation</li>
+<li>Reading datasheets and checking component specifications</li>
+</ul>
+</div>
 </section>
 
-<section class="gallery">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">Visual portfolio</div>
-      <h2>Work & Field Impressions</h2>
-    </div>
-    <div class="gallery-grid">
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=85" alt="Electronics PCB" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=85" alt="Solar Panels" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=85" alt="Field tools" loading="lazy">
-    </div>
-  </div>
+<section id="contact">
+<h2>Let's talk about the work</h2>
+<p>Open to roles in electronics engineering, solar technical service, embedded systems, field operations and quality testing.</p>
+<p><a class="big" href="mailto:mutukuphilip2002@gmail.com?subject=Professional%20Opportunity">mutukuphilip2002@gmail.com</a></p>
+<ul>
+<li><a href="tel:+254742511543">+254 742 511 543</a></li>
+<li><a href="https://www.linkedin.com/in/philip-mutuku-b2ba09230/">LinkedIn profile</a></li>
+</ul>
 </section>
 
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker" style="color:#83bdff">Contact</div>
-      <h2>Get In Touch</h2>
-      <p>Available for roles in electronics engineering, solar technical service, embedded systems, physical field operations, and quality testing.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-card">
-        <h3>Contact details</h3>
-        <div class="contact-line">✉️ <a href="mailto:mutukuphilip2002@gmail.com">mutukuphilip2002@gmail.com</a></div>
-        <div class="contact-line">☎️ <a href="tel:+254742511543">+254 742 511 543</a></div>
-        <div class="contact-line">📍 Machakos / Nairobi, Kenya</div>
-        <div class="contact-line">🔗 <a href="https://www.linkedin.com/in/philip-mutuku-b2ba09230/" target="_blank" rel="noopener">LinkedIn Profile ↗</a></div>
-      </div>
-      <div class="contact-card">
-        <h3>Professional Enquiries</h3>
-        <p class="contact-note">Send an email or message via LinkedIn regarding potential technical opportunities, contracts, or engineering positions.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:mutukuphilip2002@gmail.com?subject=Professional%20Opportunity">Email Philip ↗</a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/philip-mutuku-b2ba09230/" target="_blank" rel="noopener">Connect on LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="container footer-inner">
-    <span>© <span id="year"></span> Mwale Philip Mutuku · Electronics Engineer</span>
-    <span>Professional Engineering Portfolio</span>
-  </div>
-</footer>
+<footer>&copy; Philip Mutuku Mwale</footer>
 
 <script>
-const menu = document.getElementById('menu'), nav = document.getElementById('nav');
-menu.addEventListener('click', () => {
-  const open = nav.classList.toggle('open');
-  menu.setAttribute('aria-expanded', String(open));
-  menu.textContent = open ? '✕' : '☰';
-});
-nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  nav.classList.remove('open');
-  menu.setAttribute('aria-expanded', 'false');
-  menu.textContent = '☰';
-}));
-document.getElementById('year').textContent = new Date().getFullYear();
+const curtain=document.querySelector('.curtain');
+let busy=false;
+function go(id){
+  const want=document.getElementById(id)?id:'home';
+  const now=document.querySelector('section.on');
+  if(now.id===want||busy)return;
+  busy=true;
+  curtain.classList.add('run');
+  setTimeout(()=>{
+    now.classList.remove('on');
+    document.getElementById(want).classList.add('on');
+    scrollTo(0,0);
+    document.querySelectorAll('nav a[href^="#"]').forEach(a=>a.classList.toggle('act',a.hash==='#'+want));
+  },500);
+  setTimeout(()=>{
+    curtain.classList.remove('run');
+    busy=false;
+    const latest=location.hash.slice(1)||'home';
+    if(latest!==want)go(latest);
+  },1000);
+}
+addEventListener('hashchange',()=>go(location.hash.slice(1)));
+go(location.hash.slice(1)||'home');
 </script>
 </body>
 </html>
